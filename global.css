@@ -1,0 +1,126 @@
+body { font-family: "Times New Roman", arial, sans-serif; 
+       font-size: 14px; 
+       line-height: 1.5;
+       background: #f1ece9; 
+       margin: auto;     /*this centers everything vertically*/
+       width: 800px; }    /*this sets the width of everything: same as landscape img*/ 
+/* Above changes everything within the body tag */ 
+
+
+h1 { font-size: 180%; }
+h2 { font-size: 150%; } 
+/* Above makes the heading and subheadings a comparatively larger font */ 
+   
+
+#para1 {font-size: 160%;          /* these paras are the links over the landscape */
+        font-weight: bold;
+      position: relative;         /*these set the position over the image */
+      left: 150px; 
+      bottom: 720px; } 
+#para1 a:link {color: #f1ece9; }    
+#para1 a:visited {color: #f1ece9; }  
+#para1 a:hover {color: #89a472; }   
+
+#para2 {font-size: 160%; 
+        font-weight: bold;
+      position: relative; 
+      left: 30px; 
+      bottom: 1440px; }
+#para2 a:link {color: #f1ece9; }
+#para2 a:visited {color: #f1ece9; }
+#para2 a:hover {color: #89a472; }
+
+#para3 {font-size: 160%; 
+        font-weight: bold;
+      position: relative; 
+      left: 720px; 
+      bottom: 1430px; }
+#para3 a:link {color: #f1ece9; }
+#para3 a:visited {color: #f1ece9; }
+#para3 a:hover {color: #89a472; }
+
+#para4 {font-size: 160%; 
+        font-weight: bold;
+      position: relative; 
+      left: 510px; 
+      bottom: 1210px; }
+#para4 a:link {color: #f1ece9; }
+#para4 a:visited {color: #f1ece9; }
+#para4 a:hover {color: #89a472; }
+
+
+a:link {color: #496333; }          /* these are any undefined/ unnamed links */
+a:visited {color: #635037; }
+a:hover {color: #2e4a17; }
+
+
+#link {background-color: #d5c2a9;    /*these make the undefined/ unnamed links look like buttons */
+       padding: 5px 10px; 
+       text-align: center;
+       text-decoration: none;
+       display: inline-block; 
+     border-style: solid;
+     border-size: 1px;
+     border-color: #635037; }
+
+
+#text1 {width: 600px; }        /* this is the first text for dolls eyes */ 
+#text3 {width: 300px;         /* this is the second text for dolls eyes */
+        position: relative;
+        left: 320px;
+        bottom: 290px; }
+#dollslink {position: relative;    /* link to landscape on dolls eyes page*/ 
+            bottom: 80px;}
+#lonepine1 {position: relative;    /*this is the dolls eyes lone pine img */
+             right: 150px;
+             bottom: 300px; }
+
+
+
+#text2 {width: 330px;          /*this is the text for sensitive fern */
+        position: relative;
+        left: 420px;
+        bottom: 400px; }
+
+
+
+#maplenote {position: relative;    /* this is the 'handwritten' note for maple */
+             left: 430px;
+             bottom: 500px; }
+#bark {position: relative;         /* this is on maple page*/
+         bottom: 850px; 
+          left: 150px;}
+#pinemaple {position: absolute;    /* lonepine maple excerpt*/ 
+             top: 800px;
+             right: 200px;}
+#tallmaple {position: relative;     /*other maple excerpt*/
+             bottom: 400px;}
+#inatmaple {position: relative;
+             bottom: 250px;}
+#maplelink {position: relative;
+            bottom: 700px;
+            right: 200px;}
+
+
+
+#sapp {position: relative;       /*text on sapsucker page*/
+           bottom: 50px;
+           left: 150px;}
+#barksketch {position: relative;    /*last img on sapsucker pg*/
+              bottom: 50px;
+               left: 50px;}
+#saplink {position: relative;         /*landscape link in sapsucker pg. dont know why it lost all formatting. copy pasted it here, is working, yippee*/
+           bottom: 300px;
+           left: 50px;
+           background-color: #d5c2a9;
+           padding: 5px 10px; 
+           text-align: center;
+           text-decoration: none;
+           display: inline-block; 
+           border-style: solid;
+           border-size: 1px;
+           border-color: #635037;}
+table, th, td {border: 1.5px solid;            /*id table in sapsucker page!*/
+               border-color: #496333;
+               border-collapse: collapse; }
+th, td {padding: 5px; }
